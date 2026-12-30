@@ -7,7 +7,7 @@ const params=new URLSearchParams(location.search);
 const serviceSelect=document.getElementById("serviceSelect");
 if(serviceSelect&&params.get("service"))serviceSelect.value=params.get("service");
 const whatsappNumber="0692390402"; // Add the approved international-format WhatsApp number, digits only.
-document.querySelectorAll(".whatsapp-link").forEach(a=>{if(whatsappNumber){a.href=`https://wa.me/${whatsappNumber}`;a.target="_blank";a.rel="noopener";}else{a.addEventListener("click",e=>{e.preventDefault();alert("The official Creative Lab WhatsApp number has not yet been configured.");});}});
+document.querySelectorAll(".whatsapp-link").forEach(a=>{if(whatsappNumber){a.href=`https://wa.me/message/CAYWMZFRTGM7F1`;a.target="_blank";a.rel="noopener";}else{a.addEventListener("click",e=>{e.preventDefault();alert("The official Creative Lab WhatsApp number has not yet been configured.");});}});
 function mailForm(formId,statusId,subjectPrefix,fields){
  const form=document.getElementById(formId);if(!form)return;
  form.addEventListener("submit",e=>{e.preventDefault();if(!form.reportValidity())return;
